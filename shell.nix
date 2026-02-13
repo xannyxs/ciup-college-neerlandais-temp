@@ -11,11 +11,11 @@ pkgs.mkShell {
     python313Packages.seaborn
     python313Packages.jupyterlab
     python313Packages.ipykernel
+    python313Packages.requests
   ];
 
   shellHook = ''
     echo "Climate Analysis Environment Ready!"
     echo "Run: jupyter lab"
-    echo "  or: jupyter notebook"
   '';
 }
